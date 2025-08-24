@@ -1,2 +1,7 @@
-# timequity-infra
-Timequity Infra: CI/CD workflows, environments, deployment notes
+# Timequity Infra
+
+- Reusable GitHub Actions workflows
+- Environment notes (Arbitrum testnet/mainnet)
+- Deployment checklists
+
+CI configs are generic and reusable across repos.
